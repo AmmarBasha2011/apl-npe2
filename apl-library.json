@@ -1,20 +1,20 @@
 {
-  "name": "npe2",
-  "package": "npe2",
-  "version": "1.0.0",
-  "title": "مكتبة npe2 — مكتبة npe2 للغة APL للغة APL",
-  "description": "مكتبة npe2 للغة APL. كلمات عربية للغة APL تلف حزمة npe2.",
-  "entry": "npe2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "npe2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "npe2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-npe2"
+ "name": "npe2",
+ "package": "npe2",
+ "version": "1.0.0",
+ "title": "مكتبة npe2 للغة APL",
+ "description": "مكتبة npe2 للغة APL. كلمات عربية للغة APL تلف حزمة npe2.",
+ "entry": "npe2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "npe2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "npe2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-npe2"
 }
