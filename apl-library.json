@@ -3,7 +3,7 @@
  "package": "npe2",
  "version": "1.0.0",
  "title": "مكتبة npe2 للغة APL",
- "description": "مكتبة npe2 للغة APL. كلمات عربية للغة APL تلف حزمة npe2.",
+ "description": "محرّك إضافات napari بأسماء عربية: البيانات الوصفية والمانيفست والمدراء.",
  "entry": "npe2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
